@@ -7,8 +7,8 @@ description = "Rust library to access the Profound API"
 authors = ["Profound <support@tryprofound.com>"]
 license = "Apache-2.0"
 repository = "https://github.com/cooper-square-technologies/profound-rust-sdk"
-homepage = "https://docs.tryprofound.com"
-documentation = "https://docs.tryprofound.com"
+homepage = "https://docs.profound.com"
+documentation = "https://docs.profound.com"
 keywords = ["api", "sdk", "client"]
 categories = ["api-bindings"]
 
